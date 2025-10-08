@@ -25,7 +25,7 @@ function Register() {
     }
 
     localStorage.setItem("user", JSON.stringify(form));
-    navigate("/login"); // ✅ redirect to login after registration
+    navigate("/login"); 
   };
 
   return (
